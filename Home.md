@@ -2,14 +2,17 @@
 ## 中国电子工业标准化技术协会
 ### [面向机器学习的数据标注规程](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=28148)
 协会联合业内厂商参与的一个通用数据标注规范，用于统一数据标注格式
-### [人工智能 深度学习算法评估规范](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=24193)
+### [深度学习算法评估规范](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=24193)
 业界巨头参与编制的，互相之间认可的评估标准
+### [小样本机器学习样本量和算法要求](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=28143)
+商汤、科大讯飞参与编制，BAT等互联网企业没有参与
+## 全国信息安全标准化委员会
 ### [人工智能安全标准化白皮书（2019版）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86%E5%8C%96.pdf)
-安全相关内容，全国信息安全标准化委员会编制
+安全相关内容
+## 中国电子技术标准化研究院
 ### [人工智能标准化白皮书（2018）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E5%8C%96%E7%99%BD%E7%9A%AE%E4%B9%A6(2018%E7%89%88).docx)
-中国电子技术标准化研究院编制，业界巨头基本都参与了
+## 国家标准化管理委员会
 ### [新一代人工智能标准体系建设指南](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE%E6%8C%87%E5%8D%97.pdf)
-国家标准化管理委员会编制，2020年8月4日
 
 ## AI相关行业协会/联盟
 
