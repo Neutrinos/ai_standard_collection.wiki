@@ -15,7 +15,9 @@
 ### [人工智能标准化白皮书（2018）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E5%8C%96%E7%99%BD%E7%9A%AE%E4%B9%A6(2018%E7%89%88).docx)
 ## 国家标准化管理委员会
 ### [新一代人工智能标准体系建设指南](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE%E6%8C%87%E5%8D%97.pdf)
-
+指导性文件
+### 人工智能相关术语，[征求意见稿](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%AF%E8%AF%AD%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF.pdf)
+2019年立项，目前处于征求意见阶段，具体参见[这里](http://std.samr.gov.cn/gb/search/gbDetailed?id=850FC7468166D4C5E05397BE0A0A59CB)
 ## AI相关行业协会/联盟
 
 ### [针对内容安全的人工智能数据标注指南团体标准](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E9%92%88%E5%AF%B9%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E6%8D%AE%E6%A0%87%E6%B3%A8%E6%8C%87%E5%8D%97%E5%9B%A2%E4%BD%93%E6%A0%87%E5%87%86.pdf)
