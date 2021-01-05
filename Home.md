@@ -1,5 +1,14 @@
 # 国内标准
-## 人工智能安全标准化白皮书（2019版）,
+### [人工智能安全标准化白皮书（2019版）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86%E5%8C%96.pdf)
+安全相关内容，全国信息安全标准化委员会编制
+### [人工智能标准化白皮书（2018）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E5%8C%96%E7%99%BD%E7%9A%AE%E4%B9%A6(2018%E7%89%88).docx)
+中国电子技术标准化研究院编制，业界巨头基本都参与了
+### [人工智能深度学习算法评估规范](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%AE%97%E6%B3%95%E8%AF%84%E4%BC%B0%E8%A7%84%E8%8C%83-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF%E6%A0%87%E5%87%86%E5%8C%96%E7%A0%94%E7%A9%B6%E9%99%A2.pdf)
+中国人工智能开源软件发展联盟编制的，基本是业界巨头参与制定的
+### [新一代人工智能标准体系建设指南](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE%E6%8C%87%E5%8D%97.pdf)
+国家标准化管理委员会编制，2020年8月4日
+### [针对内容安全的人工智能数据标注指南团体标准](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E9%92%88%E5%AF%B9%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E6%8D%AE%E6%A0%87%E6%B3%A8%E6%8C%87%E5%8D%97%E5%9B%A2%E4%BD%93%E6%A0%87%E5%87%86.pdf)
+互联网协会发布的，2020年9月24日发布
 
 # 国际标准
 ## ISO/IEC [链接](https://www.iso.org/committee/6794475/x/catalogue/) 
