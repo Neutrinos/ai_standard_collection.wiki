@@ -30,3 +30,5 @@ ISO/IEC 标准文档的各个阶段数字[含义](https://www.iso.org/stage-code
 
 `ISO/IEC DTR 24027 Bias in AI systems and AI aided decision making`
 
+### 已发布的文档(stage60.00)
+[ISO/IEC TR 24028:2020 Overview of trustworthiness in artificial intelligence](https://www.iso.org/obp/ui/#iso:std:iso-iec:tr:24028:ed-1:v1:en)
