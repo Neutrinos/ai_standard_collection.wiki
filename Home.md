@@ -6,6 +6,8 @@
 业界巨头参与编制的，互相之间认可的评估标准
 ### [小样本机器学习样本量和算法要求](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=28143)
 商汤、科大讯飞参与编制，BAT等互联网企业没有参与
+### [机器学习模型及系统的质量要素和测试方法](http://www.ttbz.org.cn/Pdfs/Index/?ftype=st&pms=28145)
+各个高校参与制定，互联网公司基本没参与
 ## 全国信息安全标准化委员会
 ### [人工智能安全标准化白皮书（2019版）](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%E6%A0%87%E5%87%86%E5%8C%96.pdf)
 安全相关内容
