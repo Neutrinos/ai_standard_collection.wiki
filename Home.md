@@ -18,6 +18,7 @@
 指导性文件，参考价值一般
 ***
 ## 国家标准化管理委员会
+### 全国信息技术标准化技术委员会,具体标准制定的进行阶段可以参考[这里](http://std.samr.gov.cn/search/std?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD)
 #### [新一代人工智能标准体系建设指南](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E6%96%B0%E4%B8%80%E4%BB%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%87%E5%87%86%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE%E6%8C%87%E5%8D%97.pdf)
 指导性文件
 #### 人工智能相关术语，[征求意见稿](https://github.com/Neutrinos/ai_standard_collection/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%AF%E8%AF%AD%E5%BE%81%E6%B1%82%E6%84%8F%E8%A7%81%E7%A8%BF.pdf)
